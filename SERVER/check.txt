@@ -1,0 +1,12 @@
+USER
+
+REGISTER CHECK
+LOGIN check
+new link check
+logout check
+
+getuser check
+update user check
+create admin check
+getAdminProfile check 
+delet admin check
